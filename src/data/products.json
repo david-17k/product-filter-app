@@ -1,0 +1,164 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Earbuds",
+      "description": "Noise cancellation earbuds",
+      "price": 1499,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552231693?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "description": "Fitness tracking watch",
+      "price": 2499,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Bluetooth Speaker",
+      "description": "Portable speaker",
+      "price": 1999,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1585386959984-2c6f8f2a1f12?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Laptop Bag",
+      "description": "Waterproof laptop bag",
+      "price": 899,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1526481280695-3c687fd643ed?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Sunglasses",
+      "description": "UV protection glasses",
+      "price": 699,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Running Shoes",
+      "description": "Comfortable sports shoes",
+      "price": 2999,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 7,
+      "name": "T-Shirt",
+      "description": "Cotton casual t-shirt",
+      "price": 499,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1520975958225-72d2b8dce3d6?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "name": "Jeans",
+      "description": "Slim fit denim jeans",
+      "price": 1299,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "name": "Cookware Set",
+      "description": "Non-stick cookware",
+      "price": 1899,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1582582494700-9c5f11a1a3e2?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 10,
+      "name": "Wall Clock",
+      "description": "Modern design clock",
+      "price": 799,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 11,
+      "name": "Table Lamp",
+      "description": "LED desk lamp",
+      "price": 999,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 12,
+      "name": "Notebook",
+      "description": "A5 ruled notebook",
+      "price": 199,
+      "category": "Stationery",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 13,
+      "name": "Pen Set",
+      "description": "Smooth writing pens",
+      "price": 149,
+      "category": "Stationery",
+      "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 14,
+      "name": "Backpack",
+      "description": "Travel friendly backpack",
+      "price": 1199,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1542291026-9eec264c27ff?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 15,
+      "name": "Water Bottle",
+      "description": "1L steel bottle",
+      "price": 399,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 16,
+      "name": "Book - JavaScript",
+      "description": "Learn JS fast",
+      "price": 599,
+      "category": "Books",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 17,
+      "name": "Book - React",
+      "description": "React beginner guide",
+      "price": 699,
+      "category": "Books",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 18,
+      "name": "Gaming Mouse",
+      "description": "RGB mouse",
+      "price": 1299,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 19,
+      "name": "Keyboard",
+      "description": "Mechanical keyboard",
+      "price": 2199,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 20,
+      "name": "Hoodie",
+      "description": "Warm winter hoodie",
+      "price": 1599,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1520975958225-2d2b8dce3d6f?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  api:
+    image: node:22-alpine
+    
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "npm install && npx json-server --watch src/data/products.json --port 3001 --host 0.0.0.0"
+    ports:
+      - "3001:3001"
+
+  frontend:
+    build: .
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api
